@@ -1,0 +1,25 @@
+/* src/styles/LoginPage.css */
+
+.login-page {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+/* Error text below inputs */
+.error-text {
+  font-size: 0.875rem;
+  color: red;
+  margin-top: 4px;
+}
+
+/* HD blue login button */
+.hd-btn {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  border: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.hd-btn:hover {
+  background: linear-gradient(90deg, #0056b3, #004494);
+  box-shadow: 0px 4px 15px rgba(0, 91, 187, 0.6);
+}

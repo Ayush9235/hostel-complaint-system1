@@ -1,0 +1,11 @@
+/* src/PageStyles.css */
+.page-background {
+  background-image: url('/hostel1.jpg');  /* Public folder path */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

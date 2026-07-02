@@ -1,0 +1,86 @@
+/* src/styles/RegisterPage.css */
+
+/* Full page styling */
+.register-page {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #fff;
+}
+
+/* Card styling */
+.register-page .card {
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease-in-out;
+}
+
+.register-page .card:hover {
+  transform: translateY(-3px);
+}
+
+/* Form controls */
+.register-page .form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 15px;
+}
+
+.register-page .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+/* Error message */
+.register-page .invalid-feedback {
+  font-size: 0.9rem;
+  color: #dc3545;
+}
+
+/* Password input with eye icon */
+.register-page .input-group .btn {
+  border-radius: 0 8px 8px 0;
+  border-left: none;
+  background: #f8f9fa;
+  color: #555;
+  transition: background 0.2s ease;
+}
+
+.register-page .input-group .btn:hover {
+  background: #e9ecef;
+  color: #000;
+}
+
+/* Submit button */
+.register-page .btn-primary {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  font-weight: 600;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.register-page .btn-primary:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-1px);
+}
+
+/* Link styling */
+.register-page a {
+  text-decoration: none;
+  color: #0d6efd;
+  font-weight: 500;
+}
+
+.register-page a:hover {
+  text-decoration: underline;
+}

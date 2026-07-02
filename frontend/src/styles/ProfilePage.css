@@ -1,0 +1,26 @@
+/* src/styles/ProfilePage.css */
+.profile-page {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border: 3px solid #ddd;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+.card-header {
+  font-weight: bold;
+  text-align: center;
+}
+
+.btn-danger {
+  padding: 10px 30px;
+  border-radius: 25px;
+  font-weight: 500;
+}
